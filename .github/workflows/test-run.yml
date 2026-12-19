@@ -7,3 +7,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "hello world"
+      - run: ls -la
+      - run: cat .github/workflows/secret-echo.yml
